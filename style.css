@@ -174,23 +174,21 @@ body {
   .container {
     margin: 0;
     padding: 0;
-    height: 100vh;
   }
   .nav-bar {
-    width: 43vh;
+    width: 90%;
     height: 100%;
-    gap: 1.5rem;
   }
 
   .nav-bar input {
-    width: 15rem;
+    width: 20rem;
   }
   .class-boxes {
     gap: 4rem;
   }
 
   .main {
-    width: 95%;
-    height: 57vh;
+    height: 45vh;
+    width: 50vh;
   }
 }
