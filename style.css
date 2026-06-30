@@ -25,7 +25,7 @@ body {
   margin: 2rem;
   place-items: center;
   width: 80vh;
-  height: 93vh;
+  height: 90%;
   background-color: white;
   border-radius: 8px;
   box-shadow: 0 0 5px rgb(195, 195, 195);
@@ -101,7 +101,7 @@ body {
 .main {
   display: block;
   width: 70vh;
-  height: 43vh;
+  height: 40vh;
   margin-top: 1rem;
   overflow-y: auto;
 }
@@ -176,19 +176,19 @@ body {
     padding: 0;
   }
   .nav-bar {
-    width: 90%;
+    width: 44vh;
     height: 100%;
   }
 
   .nav-bar input {
-    width: 20rem;
+    width: 85%;
   }
   .class-boxes {
-    gap: 4rem;
+    gap: 3rem;
   }
 
   .main {
-    height: 45vh;
-    width: 50vh;
+    width: 40vh;
+    height: 50vh;
   }
 }
