@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do list</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!------------------------------------------HEADER---------------------------------------->
+      <header class="header">
+        <div class="title-todo">
+          <div class="logo-img"></div>
+          <h1 class="logo">To Do List</h1>
+          <p>Organiza tus tareas para mas productividad</p>
+        </div>
+
+        <div class="nav-bar">
+          <input
+            type="text"
+            id="input-busqueda"
+            placeholder="Añade una tarea..."
+          />
+          <button class="btn" onclick="addNewTask()">+ Agregar</button>
+        </div>
+
+        <div class="class-boxes">
+          <button
+            class="todas-btn btn displayed-btn"
+            id="todas-btn"
+            onclick="displayElementTodas()"
+          >
+            Todas
+          </button>
+          <button
+            class="btn"
+            id="pendientes-btn"
+            onclick="displayElementPendientes()"
+          >
+            Pendientes
+          </button>
+          <button
+            class="btn completadas-btn"
+            id="completadas-btn"
+            onclick="displayElementCompletadas()"
+          >
+            Completadas
+          </button>
+        </div>
+      </header>
+      <!------------------------------------------MAIN---------------------------------------->
+      <main class="main">
+        <ul class="tasks-container display-container" id="tasks-container">
+          <!--Aqui van las tareas
+          <li class="tarea">
+            <div>
+              <a
+                class="bx bx-circle"
+                onclick="checkTask(this)"
+                id="checkbox"
+              ></a>
+              <p>Ejemplo de Tarea</p>
+            </div>
+
+            <a
+              class="bx bx-trash"
+              id="bx-trash"
+              onclick="removeTask($task.id)"
+            ></a>
+          </li>
+          -->
+        </ul>
+
+        <ul class="left-tasks-container" id="left-tasks-container"></ul>
+
+        <ul
+          class="completed-tasks-container"
+          id="completed-tasks-container"
+        ></ul>
+      </main>
+      <!------------------------------------------FOOTER---------------------------------------->
+      <footer class="footer">
+        <p>
+          <span id="task-counter-left">0</span> pendientes de
+          <span id="task-counter-all">0</span> tareas
+        </p>
+        <button class="limpiar-btn btn" id="clean-tasks-btn">
+          Limpiar Completadas
+        </button>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
