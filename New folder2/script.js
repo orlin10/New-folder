@@ -28,6 +28,8 @@ function addNewTask() {
     displayLeftTasks();
     displayCompletedTasks();
   }
+
+  inputTarea.value = "";
 }
 
 function displayTasks() {
@@ -51,11 +53,8 @@ function displayTasks() {
           </li>`;
   });
 
-  inputTarea.value = "";
   countTasks();
 }
-
-//HEREEEEEEEEEEEEEEEEEEEEEEEEEE!
 
 function displayLeftTasks() {
   leftTasksContainer.innerHTML = "";
@@ -73,7 +72,7 @@ function displayLeftTasks() {
             <a class="bx bx-trash " onclick="removeTask(${task.id})"></a>
           </li>`;
   });
-  inputTarea.value = "";
+
   countTasks();
 }
 
@@ -93,7 +92,7 @@ function displayCompletedTasks() {
             <a class="bx bx-trash " onclick="removeTask(${task.id})"></a>
           </li>`;
   });
-  inputTarea.value = "";
+
   countTasks();
 }
 
@@ -101,11 +100,8 @@ function displayCompletedTasks() {
 
 function checkTask(id) {
   const task = array.find((task) => task.id === id);
-  if (task.completed) {
-    task.completed = false;
-  } else {
-    task.completed = true;
-  }
+
+  task.completed = !task.completed;
 
   displayTasks();
   displayLeftTasks();
